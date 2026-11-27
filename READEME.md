@@ -8,6 +8,6 @@ O endpoint `/exercicios/{id}/progressao` aplica uma regra de negócio real: comp
 
 ### Como rodar localmente
 
-Git clone https://github.com/seu-usuario/treino-api.git
+Git clone https://github.com/LeonardoAugusto1/Treino-Api.git
 
 ./mvnw spring-boot:run
